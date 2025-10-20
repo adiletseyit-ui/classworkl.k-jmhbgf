@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stay Updated Design</title>
+    <style>
+        body {
+            background-color: #272c3d;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            display: flex;
+            max-width: 900px;
+            overflow: hidden;
+        }
+
+        .content {
+            padding: 50px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .image-side {
+            flex: 1;
+            background: linear-gradient(135deg, #ff8c42, #ff5733);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-width: 350px;
+            position: relative;
+        }
+
+        .title {
+            font-size: 40px;
+            font-weight: bold;
+            color: #272c3d;
+            margin-bottom: 20px;
+        }
+
+        .subtitle {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .list-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+            color: #272c3d;
+            font-size: 16px;
+        }
+
+        .checkbox {
+            color: #ff5733;
+            margin-right: 15px;
+            font-size: 20px;
+        }
+
+        .form-group {
+            margin-top: 30px;
+        }
+
+        .label {
+            font-size: 14px;
+            font-weight: bold;
+            color: #272c3d;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .email-input {
+            width: 100%;
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+            font-size: 16px;
+            color: #aaa;
+        }
+
+        .subscribe-button {
+            width: 100%;
+            padding: 15px;
+            background-color: #272c3d;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+
+        .subscribe-button:hover {
+            background-color: #3e445b;
+        }
+
+        /* Имитация иллюстрации */
+        .illustration-card {
+            background: white;
+            width: 50%;
+            height: 60%;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            position: absolute;
+            transform: translate(-10%, -5%);
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            box-sizing: border-box;
+            opacity: 0.9;
+        }
+
+        .chart-mock {
+            flex-grow: 1;
+            display: flex;
+            padding-top: 10px;
+        }
+
+        .chart-lines {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            padding-right: 20px;
+        }
+
+        .line {
+            height: 5px;
+            background: #eee;
+            border-radius: 2px;
+        }
+
+        .line:nth-child(1) { width: 80%; }
+        .line:nth-child(2) { width: 60%; }
+        .line:nth-child(3) { width: 90%; }
+        .line:nth-child(4) { width: 40%; }
+
+        .chart-graph {
+            flex: 1;
+            position: relative;
+            background: linear-gradient(to top right, #ff8c42, #ff5733);
+            mask-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path fill="none" stroke="black" stroke-width="2" d="M0 80 Q 25 20, 50 40 T 100 20"/></svg>');
+            mask-repeat: no-repeat;
+            mask-size: 100% 100%;
+        }
+
+        .dot-94 {
+            position: absolute;
+            right: -20px;
+            bottom: -30px;
+            width: 60px;
+            height: 60px;
+            background-color: #ff5733;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 20px;
+            font-weight: bold;
+            color: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            border: 5px solid white;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="content">
+            <div class="title">
+                Stay updated!
+            </div>
+            <div class="subtitle">
+                Join 60,000+ product managers receiving monthly updates on:
+            </div>
+            <div class="list">
+                <div class="list-item">
+                    <span class="checkbox">✓</span> Product discovery and building what matters
+                </div>
+                <div class="list-item">
+                    <span class="checkbox">✓</span> Measuring to ensure updates are a success
+                </div>
+                <div class="list-item">
+                    <span class="checkbox">✓</span> And much more!
+                </div>
+            </div>
+            <div class="form-group">
+                <label class="label" for="email">Email address</label>
+                <input class="email-input" type="email" id="email" value="email@company.com">
+                <button class="subscribe-button">Subscribe to monthly newsletter</button>
+            </div>
+        </div>
+        <div class="image-side">
+            <div class="illustration-card">
+                <div style="height: 5px; background-color: #ff5733; width: 30%; border-radius: 2px; margin-bottom: 10px;"></div>
+                <div class="chart-mock">
+                    <div class="chart-lines">
+                        <div class="line"></div>
+                        <div class="line"></div>
+                        <div class="line"></div>
+                        <div class="line"></div>
+                    </div>
+                    <div class="chart-graph"></div>
+                </div>
+                <div class="dot-94">94</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
